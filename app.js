@@ -163,12 +163,19 @@ const ROUTES = [
   { day: 4, ferry: false, pts: [[11.6713, 92.7393], [11.6685, 92.7385], [11.6412, 92.7297]] },
 ];
 
-// ===== INITIALIZE LEAFLET MAP =====
+// ===== INITIALIZE LEAFLET MAP (ZERO API KEY TILES) =====
 const map = L.map('tripMap', { scrollWheelZoom: false }).setView([11.84, 92.88], 10);
-L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png', {
-  attribution: '&copy; OpenStreetMap &copy; CARTO',
-  maxZoom: 18,
-}).addTo(map);
+
+const esriStreet = L.tileLayer(
+  'https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}',
+  { attribution: 'Tiles &copy; Esri', maxZoom: 18 }
+);
+const osmStandard = L.tileLayer(
+  'https://tile.openstreetmap.org/{z}/{x}/{y}.png',
+  { attribution: '&copy; OpenStreetMap contributors', maxZoom: 18 }
+);
+esriStreet.addTo(map);
+L.control.layers({ 'Island Street Map': esriStreet, 'OpenStreetMap': osmStandard }, null, { position: 'topright' }).addTo(map);
 
 let activeLayer = L.layerGroup().addTo(map);
 const markerById = {};
@@ -276,7 +283,7 @@ const BUDGET_TIERS = {
       { cat: 'Hotels (3 Nights, Twin-Sharing)', pp: '₹5,500 – ₹8,500', total: '₹11,000 – ₹17,000', pct: 18, note: '2N Havelock + 1N Port Blair (~₹3,500–₹5,500/night per room).' },
       { cat: 'Activities & Entry Tickets', pp: '₹4,200 – ₹6,000', total: '₹8,400 – ₹12,000', pct: 13, note: '1 Discovery Scuba Dive each (~₹3.5k–₹5k) + Ross boat + Cellular Jail.' },
       { cat: 'Inter-Island Ferries (2 Legs)', pp: '₹3,000 – ₹3,800', total: '₹6,000 – ₹7,600', pct: 9, note: 'Makruzz / Nautika Premium (Port Blair ↔ Havelock).' },
-      { cat: 'Food & Cafés (4 Days)', pp: '₹2,600 – ₹3,500', total: '₹5,200 – ₹7,000', pct: 8, note: 'Beachside cafés, seafood & final Port Blair rooftop dinner.' },
+      { cat: 'Food & Cafés (4 Days · Veg)', pp: '₹2,600 – ₹3,500', total: '₹5,200 – ₹7,000', pct: 8, note: 'Pure-veg eateries (Annapurna, Icy Spicy, Shakahaar) + beachfront veg cafés.' },
       { cat: 'Local Transport', pp: '₹1,200 – ₹1,600', total: '₹2,400 – ₹3,200', pct: 3, note: 'Havelock scooter (2 days) + Port Blair airport/jetty cabs.' },
     ],
   },
@@ -286,7 +293,7 @@ const BUDGET_TIERS = {
     rows: [
       { cat: 'Hotels (3 Nights, Beachfront)', pp: '₹21,000 – ₹33,000', total: '₹42,000 – ₹66,000', pct: 42, note: '2N SeaShell/Taj Havelock + 1N SeaShell Port Blair.' },
       { cat: 'Round-Trip Flights (HYD ↔ IXZ)', pp: '₹18,000 – ₹22,000', total: '₹36,000 – ₹44,000', pct: 31, note: 'Direct flights with preferred seats & meal combos.' },
-      { cat: 'Food & Fine Dining (4 Days)', pp: '₹4,800 – ₹6,500', total: '₹9,600 – ₹13,000', pct: 9, note: 'Beachfront dining, candlelit dinners & curated seafood.' },
+      { cat: 'Food & Fine Dining (4 Days · Veg)', pp: '₹4,800 – ₹6,500', total: '₹9,600 – ₹13,000', pct: 9, note: 'Resort beachfront vegetarian dining, candlelit dinners & artisan cafés.' },
       { cat: 'Inter-Island Ferries (Royal Class)', pp: '₹4,200 – ₹5,200', total: '₹8,400 – ₹10,400', pct: 7, note: 'Royal / upper-deck cabin seats on Makruzz & Nautika.' },
       { cat: 'Activities & Private Scuba', pp: '₹4,200 – ₹5,200', total: '₹8,400 – ₹10,400', pct: 7, note: 'Boat scuba dive + private guided Ross & Cellular Jail tour.' },
       { cat: 'Private AC Cabs & Transfers', pp: '₹1,800 – ₹2,100', total: '₹3,600 – ₹4,200', pct: 4, note: 'Private AC cabs on both islands.' },

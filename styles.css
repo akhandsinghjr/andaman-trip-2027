@@ -582,6 +582,129 @@ a:hover { text-decoration: underline; }
   font-weight: 600;
 }
 
+/* WHAT TO DO & VEG FOOD FEATURE GRIDS */
+.cost-banner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.25rem;
+  padding: 1.35rem 1.65rem;
+  border-radius: var(--radius-md);
+  background: var(--teal-deep);
+  color: #fff;
+  margin-bottom: 1.75rem;
+}
+.veg-banner {
+  background: #1B5E4B;
+}
+.banner-lbl {
+  display: block;
+  font-size: 0.74rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  opacity: 0.82;
+}
+.cost-banner strong {
+  display: block;
+  font-size: 1.35rem;
+  margin: 0.15rem 0;
+}
+.banner-sub {
+  display: block;
+  font-size: 0.82rem;
+  opacity: 0.86;
+}
+.banner-alt {
+  padding: 0.65rem 1rem;
+  border-radius: var(--radius-sm);
+  background: rgba(255, 255, 255, 0.13);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+}
+.banner-alt strong { font-size: 1.05rem; color: #F7D4BC; }
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.35rem;
+}
+.feature-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.feature-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); }
+.feature-img {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: var(--surface-alt);
+}
+.feature-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+.feature-card:hover .feature-img img { transform: scale(1.03); }
+.price-badge {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  padding: 0.3rem 0.72rem;
+  border-radius: 999px;
+  background: rgba(11, 79, 92, 0.92);
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 700;
+  backdrop-filter: blur(6px);
+}
+.price-badge.veg-badge {
+  background: rgba(27, 94, 75, 0.94);
+}
+.feature-body {
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+.loc-tag {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--coral);
+  margin-bottom: 0.35rem;
+}
+.feature-body h3 {
+  margin: 0 0 0.5rem;
+  font-family: 'Fraunces', serif;
+  font-size: 1.15rem;
+  line-height: 1.25;
+}
+.feature-body p {
+  margin: 0 0 1rem;
+  font-size: 0.89rem;
+  color: var(--muted);
+}
+.feature-foot {
+  margin-top: auto;
+  padding-top: 0.75rem;
+  border-top: 1px dashed var(--border);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.82rem;
+}
+.cost-pair { font-weight: 700; color: var(--ink); }
+.feature-foot a { font-weight: 700; color: var(--teal); white-space: nowrap; }
+
 /* STAYS & FERRIES */
 .stays-grid {
   display: grid;
@@ -901,7 +1024,7 @@ a:hover { text-decoration: underline; }
 
 /* RESPONSIVE */
 @media (max-width: 980px) {
-  .strategy-grid, .stays-grid, .tier-switcher, .checklist-grid, .survival-grid { grid-template-columns: 1fr; }
+  .strategy-grid, .stays-grid, .feature-grid, .tier-switcher, .checklist-grid, .survival-grid { grid-template-columns: 1fr; }
   .map-layout { grid-template-columns: 1fr; }
   .map-sidebar { max-height: 320px; }
   .hero-stats { grid-template-columns: repeat(2, 1fr); }

@@ -15,7 +15,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=3" />
 </head>
 <body>
   <header class="site-header" id="top">
@@ -25,12 +25,12 @@
         <span>Andaman &rsquo;27</span>
       </a>
       <nav class="nav-links" aria-label="Primary navigation">
-        <a href="#strategy">Strategy</a>
         <a href="#map-section">Route Map</a>
         <a href="#itinerary">4-Day Plan</a>
-        <a href="#stays">Stays &amp; Ferries</a>
-        <a href="#budget">Cost Estimate</a>
-        <a href="#checklist">Checklist</a>
+        <a href="#activities">What to Do</a>
+        <a href="#veg-food">Veg Food</a>
+        <a href="#stays">Stays</a>
+        <a href="#budget">Cost</a>
       </nav>
       <div class="nav-actions">
         <button class="btn-share" id="shareBtn" type="button" title="Copy shareable link">
@@ -46,6 +46,8 @@
       <a href="#strategy">Strategy</a>
       <a href="#map-section">Route Map</a>
       <a href="#itinerary">4-Day Plan</a>
+      <a href="#activities">What to Do</a>
+      <a href="#veg-food">Veg Food Guide</a>
       <a href="#stays">Stays &amp; Ferries</a>
       <a href="#budget">Cost Estimate</a>
       <a href="#checklist">Checklist</a>
@@ -237,8 +239,8 @@
               <li>
                 <span class="time mono">19:30</span>
                 <div class="slot-body">
-                  <strong>Seafood Dinner &amp; Stargazing</strong>
-                  <p>Fresh catch dinner at a Govind Nagar beachside café under dark island skies.</p>
+                  <strong>Vegetarian Beachfront Dinner &amp; Stargazing</strong>
+                  <p>Enjoy wood-fired veg pizza or pure-veg North Indian fare at <a href="https://maps.google.com/?q=Shakahaar+Pure+Veg+Havelock+Island" target="_blank" rel="noopener">Shakahaar Pure Veg</a> or <a href="https://maps.google.com/?q=Something+Different+Cafe+Havelock+Island" target="_blank" rel="noopener">Something Different</a> under dark island skies.</p>
                 </div>
               </li>
             </ol>
@@ -381,8 +383,8 @@
               <li>
                 <span class="time mono">20:00</span>
                 <div class="slot-body">
-                  <strong>Final Island Dinner in Port Blair</strong>
-                  <p>Celebrate the last night with harbor-view dining (e.g., Amaya Rooftop at SeaShell or New Lighthouse Restaurant).</p>
+                  <strong>Final Pure-Veg Dinner in Port Blair</strong>
+                  <p>Celebrate the last night with pure-veg North Indian &amp; chaat at <a href="https://maps.google.com/?q=Icy+Spicy+Port+Blair" target="_blank" rel="noopener">Icy Spicy</a> or harbor-view veg dining at Amaya Rooftop (SeaShell).</p>
                 </div>
               </li>
             </ol>
@@ -435,11 +437,255 @@
       </div>
     </section>
 
+    <!-- WHAT TO DO & ACTIVITY COSTS -->
+    <section class="section section-alt" id="activities">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">04 &middot; What to Do &amp; Exact Activity Costs</p>
+          <h2>Top Experiences &amp; How Much They Cost</h2>
+          <p class="section-lead">Every must-do experience across Havelock and Port Blair with real photos, approximate INR pricing (per person &amp; for 2), and booking tips.</p>
+        </div>
+
+        <div class="cost-banner">
+          <div>
+            <span class="banner-lbl">Estimated Activities Total (For 2 People)</span>
+            <strong class="mono">₹8,400 &ndash; ₹12,000</strong>
+            <span class="banner-sub">Includes Discovery Scuba (both) + Ross Island boat &amp; entry + Cellular Jail museum &amp; Light Show</span>
+          </div>
+          <div class="banner-alt">
+            <span class="banner-lbl">Snorkeling-Only Alternative</span>
+            <strong class="mono">₹3,600 &ndash; ₹5,200</strong>
+            <span class="banner-sub">Swap Scuba for Elephant Beach snorkeling</span>
+          </div>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card">
+            <div class="feature-img">
+              <img src="images/act-scuba-diver.jpg" alt="Scuba diver exploring clear turquoise coral reef waters" loading="lazy" />
+              <span class="price-badge mono">₹3,500 &ndash; ₹5,000 / person</span>
+            </div>
+            <div class="feature-body">
+              <span class="loc-tag">Havelock &middot; Day 2 Morning</span>
+              <h3>Discovery Scuba Diving (PADI / SSI)</h3>
+              <p>Beginner-friendly 1-on-1 guided dive up to 12 m depth (no swimming needed). Includes training, gear, underwater photos &amp; videos. Scheduled Saturday AM for a 46h+ no-fly buffer.</p>
+              <div class="feature-foot">
+                <span class="cost-pair mono">For 2: ₹7,000 &ndash; ₹10,000</span>
+                <a href="https://maps.google.com/?q=Scuba+Diving+Govind+Nagar+Havelock+Island" target="_blank" rel="noopener">Dive Centers &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-img">
+              <img src="images/act-snorkeling.jpg" alt="Snorkeling over shallow coral reefs in crystal-clear Andaman water" loading="lazy" />
+              <span class="price-badge mono">₹1,000 &ndash; ₹1,500 / person</span>
+            </div>
+            <div class="feature-body">
+              <span class="loc-tag">Havelock &middot; Day 2 Option B</span>
+              <h3>Elephant Beach Boat &amp; Coral Snorkeling</h3>
+              <p>20-min speedboat from Havelock Jetty to shallow coral gardens (open 7:30 AM&ndash;3:30 PM). Boat ticket usually includes a basic guided snorkel session; jet ski / sea walk extra.</p>
+              <div class="feature-foot">
+                <span class="cost-pair mono">For 2: ₹2,000 &ndash; ₹3,000</span>
+                <a href="https://maps.google.com/?q=Elephant+Beach+Havelock+Island" target="_blank" rel="noopener">Google Maps &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-img">
+              <img src="images/radhanagar-sunset.jpg" alt="Sunset swim at Radhanagar Beach, Havelock Island" loading="lazy" />
+              <span class="price-badge mono">Free Entry</span>
+            </div>
+            <div class="feature-body">
+              <span class="loc-tag">Havelock &middot; Day 1 Evening</span>
+              <h3>Radhanagar Beach Swim &amp; Sunset</h3>
+              <p>Blue-Flag certified powdery white sand beach. Swim in gentle turquoise waves and stay for the 5:30 PM sunset. Rent a scooter (~₹500&ndash;₹600/day) for the 20-min forest ride.</p>
+              <div class="feature-foot">
+                <span class="cost-pair mono">Scooter: ₹500&ndash;₹600/day</span>
+                <a href="https://maps.google.com/?q=Radhanagar+Beach+Havelock+Island" target="_blank" rel="noopener">Google Maps &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-img">
+              <img src="images/kala-pathar.jpg" alt="Kala Pathar Beach black basalt rocks and rainforest coast" loading="lazy" />
+              <span class="price-badge mono">Free Entry</span>
+            </div>
+            <div class="feature-body">
+              <span class="loc-tag">Havelock &middot; Day 2 Evening</span>
+              <h3>Kala Pathar Coastal Scooter Ride</h3>
+              <p>Quiet, uncrowded eastern coastline framed by dark basalt boulders, silver sand, and lush tropical trees. Best enjoyed between 3:30 PM and 5:30 PM with fresh coconut water.</p>
+              <div class="feature-foot">
+                <span class="cost-pair mono">Included in scooter day</span>
+                <a href="https://maps.google.com/?q=Kala+Pathar+Beach+Havelock+Island" target="_blank" rel="noopener">Google Maps &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-img">
+              <img src="images/ross-island.jpg" alt="Banyan-draped colonial ruins on Ross Island" loading="lazy" />
+              <span class="price-badge mono">₹500 &ndash; ₹750 / person</span>
+            </div>
+            <div class="feature-body">
+              <span class="loc-tag">Port Blair &middot; Day 3 Afternoon</span>
+              <h3>Ross Island Heritage Walk &amp; Deer</h3>
+              <p>15-min jetty ferry to Netaji Subhash Chandra Bose Island (open Sun; closed Wed). Walk past dramatic banyan-wrapped British church &amp; bakery ruins with friendly spotted deer.</p>
+              <div class="feature-foot">
+                <span class="cost-pair mono">For 2: ₹1,000 &ndash; ₹1,500</span>
+                <a href="https://maps.google.com/?q=Netaji+Subhas+Chandra+Bose+Island+Ross+Island+Andaman" target="_blank" rel="noopener">Google Maps &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-img">
+              <img src="images/cellular-jail.jpg" alt="Cellular Jail National Memorial in Port Blair" loading="lazy" />
+              <span class="price-badge mono">₹330 / person</span>
+            </div>
+            <div class="feature-body">
+              <span class="loc-tag">Port Blair &middot; Day 3 Evening</span>
+              <h3>Cellular Jail &amp; Light &amp; Sound Show</h3>
+              <p>Day museum entry is ₹30 (open Sun until 4:00 PM) + evening Light &amp; Sound Show is ₹300 (5:30 / 6:30 / 7:30 PM). Book tickets online 1&ndash;2 weeks ahead.</p>
+              <div class="feature-foot">
+                <span class="cost-pair mono">For 2: ₹660 total</span>
+                <a href="https://tourism.andamannicobar.gov.in/" target="_blank" rel="noopener">Book Tickets &rarr;</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- VEGETARIAN SPECIAL FOOD GUIDE -->
+    <section class="section" id="veg-food">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">05 &middot; 100% Vegetarian Island Food Guide</p>
+          <h2>What to Eat Special (Vegetarian Edition)</h2>
+          <p class="section-lead">Andaman&rsquo;s mainland settler heritage (Tamil, Telugu, Rajasthani, Punjabi &amp; Bengali) plus tropical island produce makes vegetarian dining genuinely delicious &mdash; here&rsquo;s what to try, where to eat, and what each meal costs.</p>
+        </div>
+
+        <div class="cost-banner veg-banner">
+          <div>
+            <span class="banner-lbl">4-Day Vegetarian Food Budget (For 2 People)</span>
+            <strong class="mono">₹5,200 &ndash; ₹7,200</strong>
+            <span class="banner-sub">Covers 4 days of breakfasts, pure-veg lunches, island coconuts/snacks &amp; café dinners for two</span>
+          </div>
+          <div class="banner-alt">
+            <span class="banner-lbl">Avg. Meal Cost for 2</span>
+            <strong class="mono">₹500 &ndash; ₹1,200</strong>
+            <span class="banner-sub">Pure-veg eateries ₹400&ndash;₹700 &middot; Beach cafés ₹1,000&ndash;₹1,600</span>
+          </div>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card">
+            <div class="feature-img">
+              <img src="images/food-masala-dosa.jpg" alt="Crispy South Indian Masala Dosa with coconut chutney and sambar" loading="lazy" />
+              <span class="price-badge veg-badge mono">₹400 &ndash; ₹650 for 2</span>
+            </div>
+            <div class="feature-body">
+              <span class="loc-tag">Pure Veg &middot; Port Blair (Aberdeen Bazaar)</span>
+              <h3>Andaman South Indian Tiffin &amp; Filter Coffee</h3>
+              <p>Thanks to early Tamil &amp; Telugu settlers, Port Blair serves ultra-fresh crispy Masala Dosa, fluffy Idli, fresh coconut chutney &amp; hot filter coffee. Best at iconic <strong>Annapurna Cafeteria</strong>.</p>
+              <div class="feature-foot">
+                <span class="cost-pair">Pure-Veg Kitchen</span>
+                <a href="https://maps.google.com/?q=Annapurna+Cafeteria+Aberdeen+Bazaar+Port+Blair" target="_blank" rel="noopener">Annapurna Maps &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-img">
+              <img src="images/food-indian-thali.jpg" alt="Wholesome vegetarian Indian thali with dal, paneer, sabzi, rotis and rice" loading="lazy" />
+              <span class="price-badge veg-badge mono">₹550 &ndash; ₹850 for 2</span>
+            </div>
+            <div class="feature-body">
+              <span class="loc-tag">Pure Veg &middot; Havelock (Govind Nagar)</span>
+              <h3>Homestyle Pure-Veg Island Thali &amp; Dal Baati</h3>
+              <p>Dedicated pure-veg kitchens on Havelock serving comforting North Indian thalis, paneer curries, phulkas &amp; Rajasthani dal baati. Top picks: <strong>Shakahaar Pure Veg</strong> &amp; <strong>Vrajasthani Pure Veg</strong>.</p>
+              <div class="feature-foot">
+                <span class="cost-pair">100% Pure Veg</span>
+                <a href="https://maps.google.com/?q=Shakahaar+Pure+Veg+Havelock+Island" target="_blank" rel="noopener">Shakahaar Maps &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-img">
+              <img src="images/food-thai-green-curry.jpg" alt="Aromatic coconut milk vegetable Thai green curry with steamed rice" loading="lazy" />
+              <span class="price-badge veg-badge mono">₹900 &ndash; ₹1,350 for 2</span>
+            </div>
+            <div class="feature-body">
+              <span class="loc-tag">Island Specialty &middot; Havelock Cafés</span>
+              <h3>Coconut-Milk Veg Curry &amp; Tropical Bowls</h3>
+              <p>Local island kitchens infuse veg curries &amp; Thai green curry with fresh pressed Andaman coconut milk, paired with steamed rice or fresh mango/pineapple smoothies at <strong>Full Moon Café</strong>.</p>
+              <div class="feature-foot">
+                <span class="cost-pair">Veg &amp; Vegan Friendly</span>
+                <a href="https://maps.google.com/?q=Full+Moon+Cafe+Havelock+Island" target="_blank" rel="noopener">Full Moon Maps &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-img">
+              <img src="images/food-woodfired-pizza.jpg" alt="Freshly baked wood-fired vegetarian Margherita pizza" loading="lazy" />
+              <span class="price-badge veg-badge mono">₹1,200 &ndash; ₹1,700 for 2</span>
+            </div>
+            <div class="feature-body">
+              <span class="loc-tag">Beachfront Dinner &middot; Havelock</span>
+              <h3>Wood-Fired Veg Pizza &amp; Mezze by the Sea</h3>
+              <p>Sunset beachfront dinner at <strong>Something Different &mdash; A Beachside Café</strong>: wood-fired veg pizzas, hummus &amp; pita mezze platters, and tropical mocktails (free hotel pick-up/drop on Havelock).</p>
+              <div class="feature-foot">
+                <span class="cost-pair">Great Veg Menu</span>
+                <a href="https://maps.google.com/?q=Something+Different+Cafe+Havelock+Island" target="_blank" rel="noopener">Cafe Maps &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-img">
+              <img src="images/food-paneer-tikka.jpg" alt="Char-grilled paneer tikka platter with mint chutney" loading="lazy" />
+              <span class="price-badge veg-badge mono">₹650 &ndash; ₹1,000 for 2</span>
+            </div>
+            <div class="feature-body">
+              <span class="loc-tag">Pure Veg &middot; Port Blair (Junglighat)</span>
+              <h3>Paneer Tikka, Veg Sizzlers &amp; Chaat</h3>
+              <p><strong>Icy Spicy</strong> is Port Blair&rsquo;s most loved pure-veg spot for smoky Paneer Tikka, Amritsari Kulcha with Chole, street chaat, veg sizzlers, and traditional Indian sweets &amp; kulfi.</p>
+              <div class="feature-foot">
+                <span class="cost-pair">100% Pure Veg</span>
+                <a href="https://maps.google.com/?q=Icy+Spicy+Port+Blair" target="_blank" rel="noopener">Icy Spicy Maps &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-img">
+              <img src="images/food-coconut-water.jpg" alt="Fresh chilled green tender coconut served on the beach" loading="lazy" />
+              <span class="price-badge veg-badge mono">₹120 &ndash; ₹160 for 2</span>
+            </div>
+            <div class="feature-body">
+              <span class="loc-tag">Beachside Snack &middot; All Islands</span>
+              <h3>Fresh Island Tender Coconut &amp; Tropical Fruit</h3>
+              <p>Sweeter and fuller than mainland coconuts &mdash; grab chilled green coconuts (~₹60&ndash;₹80 each) and fresh island pineapple slices right outside Radhanagar &amp; Kala Pathar beaches.</p>
+              <div class="feature-foot">
+                <span class="cost-pair">Carry Cash (₹50/₹100)</span>
+                <a href="https://maps.google.com/?q=Radhanagar+Beach+Havelock+Island" target="_blank" rel="noopener">Radhanagar &rarr;</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <!-- STAYS & FERRIES -->
     <section class="section section-alt" id="stays">
       <div class="container">
         <div class="section-head">
-          <p class="eyebrow">04 &middot; Stays &amp; Inter-Island Ferries</p>
+          <p class="eyebrow">06 &middot; Stays &amp; Inter-Island Ferries</p>
           <h2>Where to Stay (2N Havelock + 1N Port Blair)</h2>
           <p class="section-lead">Real, verified properties located in the exact recommended neighborhoods, plus official high-speed ferry booking portals for your 2 sea legs.</p>
         </div>
@@ -556,7 +802,7 @@
     <section class="section" id="budget">
       <div class="container">
         <div class="section-head">
-          <p class="eyebrow">05 &middot; 4-Day Cost Approximation (For 2 People)</p>
+          <p class="eyebrow">07 &middot; 4-Day Cost Approximation (For 2 People)</p>
           <h2>Interactive Budget Breakdown</h2>
           <p class="section-lead">Switch between travel styles to compare estimated per-person and total INR costs for the 4-Day / 3-Night itinerary (2 ferry legs + 3 hotel nights).</p>
         </div>
@@ -620,7 +866,7 @@
     <section class="section section-alt" id="checklist">
       <div class="container">
         <div class="section-head">
-          <p class="eyebrow">06 &middot; Action Plan &amp; Island Survival</p>
+          <p class="eyebrow">08 &middot; Action Plan &amp; Island Survival</p>
           <h2>Booking Timeline &amp; Packing Checklist</h2>
           <p class="section-lead">Tick items off as you book &mdash; progress saves automatically in your browser.</p>
         </div>
@@ -696,6 +942,6 @@
   <div class="toast" id="toast" role="status" aria-live="polite" hidden>Link copied to clipboard!</div>
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
-  <script src="app.js"></script>
+  <script src="app.js?v=3"></script>
 </body>
 </html>
